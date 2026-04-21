@@ -26,7 +26,7 @@
                     <a href="{{ route('team') }}" class="hover:text-green-600 transition {{ request()->routeIs('team') ? 'text-green-600 font-medium' : '' }}">Tim Kami</a>
                 </li>
                 <li>
-                    <a href="#" class="hover:text-green-600 transition">Blog</a>
+                    <a href="{{ route('blog.index') }}" class="hover:text-green-600 transition {{ request()->routeIs('blog.*') ? 'text-green-600 font-medium' : '' }}">Blog</a>
                 </li>
             </ul>
 
@@ -64,7 +64,7 @@
                     <h4 class="font-semibold mb-4">Quick Links</h4>
                     <ul class="text-gray-400 space-y-2">
                         <li><a href="{{ route('home') }}" class="hover:text-white transition">Home</a></li>
-                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="{{ route('blog.index') }}" class="hover:text-white transition">Blog</a></li>
                         <li><a href="#" class="hover:text-white transition">Services</a></li>
                     </ul>
                 </div>
